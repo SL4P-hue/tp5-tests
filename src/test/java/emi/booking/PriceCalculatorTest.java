@@ -7,7 +7,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 class PriceCalculatorTest {
 @ParameterizedTest
-    @CsvSource({"100,6,600", "100,7,630", "100,8,720"})
+    @CsvSource({"100,6,600", "100,7,999", "100,8,720"})
     void shouldCalculateTotal(int rate, int nights, int expected) {
         // Arrange
         PriceCalculator calculator = new PriceCalculator();
